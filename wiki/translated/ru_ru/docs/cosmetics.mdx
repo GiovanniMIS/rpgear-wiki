@@ -1,0 +1,77 @@
+# Тринкеты и облики
+
+Для ручной выдачи нужны права уровня 2. Укажите ник игрока в сети, селектор или `@s` для себя. В консоли уберите первый слеш и замените `@s` ником. Игрок сам выбирает, [где закрепить награду]($appearance).
+
+## Выдача из руки, по ID предмета или блока
+
+Возьмите предмет в основную руку и выполните первую команду. При выдаче другому игроку `hand` использует руку исполнителя. В остальных примерах можно выбрать ID клавишей Tab.
+
+```mcfunction
+/rpgear rewards @s grant hand gold 1.25
+/rpgear rewards @s grant item minecraft:diamond copper 0.75
+/rpgear rewards @s grant block minecraft:crafting_table none 0.9
+/rpgear rewards @s grant item farmersdelight:iron_knife iron 1
+/rpgear rewards @s grant block farmersdelight:carrot_crate gold 0.85
+/rpgear rewards @s list
+/rpgear rewards @s revoke hand
+/rpgear rewards @s revoke item minecraft:diamond
+/rpgear rewards @s revoke block minecraft:crafting_table
+```
+
+| Аргумент | Результат |
+| --- | --- |
+| `hand` или `item` | Обычная модель предмета. Для одного типа предмета это один и тот же источник |
+| `block` | Стандартное состояние блока. Если нужна особая отрисовка, используется его предметная форма |
+| `iron`, `copper`, `gold` | Железная, медная или золотая цепочка |
+| `none` | Неподвижное украшение без цепочки |
+| `0.25` – `2` | Размер от 25 до 200 %. Вводите дробь через точку. Длина цепочки сохраняется |
+
+По умолчанию цепочка железная, размер 100 %. Чтобы изменить размер, сначала укажите материал. Повторная ручная выдача того же источника обновляет оформление на текущем креплении. Для отзыва достаточно указать источник. Квестовые права учитываются отдельно.
+
+Тринкет использует только тип. Содержимое контейнера, чары, имя и сам предмет остаются у владельца. Воздух, неизвестные ID и блоки без обычной модели и предметной формы не подходят. Максимальная длина итогового ID с оформлением составляет 128 символов. Примеры с `farmersdelight` требуют Farmer’s Delight.
+
+![Слева направо — алмаз на золотой цепочке, нож на медной цепочке и ящик без цепочки](@rpgear:gui/wear_ru)
+
+## Встроенные награды
+
+| ID | Награда | Как получить |
+| --- | --- | --- |
+| `rotten_flesh` | Брелок с гнилой плотью | 1 000 зомби |
+| `zombie_head` | Голова зомби | 100 000 зомби |
+| `baby_zombie` | Зомби-малыш | 1 000 000 зомби |
+| `straps` | Ремешки | Ручная выдача |
+| `studs` | Заклёпки | Ручная выдача |
+| `diamond_buckle` | Ромбовидная пряжка | Ручная выдача |
+
+```mcfunction
+/rpgear rewards @s grant zombie_head
+/rpgear rewards @s revoke zombie_head
+/rpgear rewards @s grant all
+/rpgear rewards @s revoke all
+```
+
+`grant all` выдаёт шесть встроенных наград. `revoke all` снимает все ручные выдачи тринкетов, включая предметы и блоки. Заработанные остаются. Лимит ручных выдач — 512. Короткая запись без `rpgear:` работает для шести встроенных ID.
+
+## Облики рюкзака
+
+![Странник, Следопыт, Картограф, Фонарщик, Травник и Чародей](@rpgear:gui/backpacks)
+
+| Облик | ID | Условие |
+| --- | --- | --- |
+| Классический | `classic` | Доступен сразу |
+| Странник | `wayfarer` | Доступен сразу |
+| Следопыт | `ranger` | `minecraft:adventure/sniper_duel` |
+| Картограф | `cartographer` | `minecraft:adventure/adventuring_time` |
+| Фонарщик | `lamplighter` | `minecraft:nether/explore_nether` |
+| Травник | `herbalist` | `minecraft:husbandry/balanced_diet` |
+| Чародей | `arcanist` | `minecraft:nether/all_effects` |
+
+```mcfunction
+/rpgear skins @s list
+/rpgear skins @s grant arcanist
+/rpgear skins @s revoke arcanist
+/rpgear skins @s grant all
+/rpgear skins @s revoke all
+```
+
+Первые два облика всегда открыты. Команда `revoke` снимает только ручной доступ. Игрок сохраняет облик, полученный за достижение или [квест]($ftb-quests). [Свой дизайн рюкзака]($custom-skins).

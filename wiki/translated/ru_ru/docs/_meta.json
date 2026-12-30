@@ -1,0 +1,18 @@
+{
+  "getting-started.mdx": "Установка и первые шаги",
+  "controls.mdx": "Управление инвентарём",
+  "player-settings.mdx": "Настройки игрока",
+  "appearance.mdx": "Внешний вид сумок",
+  "themes.mdx": "Оформление и ресурспаки",
+  "server.mdx": "Настройка сервера",
+  "recipes.mdx": "Сумки и рецепты",
+  "curios.mdx": "Схема 14 слотов Curios",
+  "commands.mdx": "Команды и права",
+  "administration.mdx": "Чужие инвентари и офлайн-игроки",
+  "slot-rewards.mdx": "Выдача и отзыв ячеек",
+  "cosmetics.mdx": "Тринкеты и облики",
+  "custom-skins.mdx": "Свой облик в Blockbench",
+  "ftb-quests.mdx": "FTB Quests",
+  "compatibility.mdx": "Совместимость и языки",
+  "recovery.mdx": "Могилы и восстановление"
+}

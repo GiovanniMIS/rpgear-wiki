@@ -1,0 +1,3763 @@
+{
+ "meta": {
+  "format_version": "5.0",
+  "model_format": "java_block",
+  "box_uv": false
+ },
+ "name": "01_wayfarer",
+ "parent": "",
+ "java_block_version": "1.21.11",
+ "ambientocclusion": true,
+ "front_gui_light": true,
+ "visible_box": [
+  1,
+  1,
+  0
+ ],
+ "variable_placeholders": "",
+ "variable_placeholder_buttons": [],
+ "unhandled_root_fields": {},
+ "resolution": {
+  "width": 32,
+  "height": 32
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    1
+   ],
+   "scale": [
+    0.7,
+    0.7,
+    0.7
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -32,
+    0
+   ],
+   "translation": [
+    1,
+    3,
+    1
+   ],
+   "scale": [
+    0.76,
+    0.76,
+    0.76
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.64,
+    0.64,
+    0.64
+   ]
+  },
+  "gui": {
+   "rotation": [
+    18,
+    -29,
+    0
+   ],
+   "translation": [
+    0,
+    -0.7,
+    0
+   ],
+   "scale": [
+    0.93,
+    0.93,
+    0.93
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  }
+ },
+ "elements": [
+  {
+   "name": "Корпус",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4,
+    3,
+    5
+   ],
+   "to": [
+    12,
+    10,
+    10
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    8.0,
+    6.5,
+    7.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      8,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      7,
+      5,
+      14
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      7,
+      5,
+      14
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      8,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      26,
+      9,
+      31
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      5,
+      7,
+      13,
+      12
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "4dd02159-45a0-581a-9d02-fb82c1eda9c8"
+  },
+  {
+   "name": "Усиленное дно",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4,
+    3,
+    10
+   ],
+   "to": [
+    12,
+    4,
+    11
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    8.0,
+    3.5,
+    10.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      1,
+      31,
+      9,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      1,
+      31,
+      9,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1,
+      31,
+      9,
+      32
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      1,
+      31,
+      9,
+      32
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "0b6a6ca7-5c4a-5807-b503-d620221d219d"
+  },
+  {
+   "name": "Кожа",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4,
+    10,
+    5
+   ],
+   "to": [
+    12,
+    12,
+    11
+   ],
+   "autouv": 0,
+   "color": 1,
+   "origin": [
+    8.0,
+    11.0,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      19,
+      18,
+      21
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      28,
+      16,
+      30
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      10,
+      28,
+      16,
+      30
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      19,
+      18,
+      21
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      14,
+      8,
+      20
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      20,
+      8,
+      26
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "07787a65-227d-51d1-9484-2b4a008331a1"
+  },
+  {
+   "name": "Отворот",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4,
+    8,
+    10
+   ],
+   "to": [
+    12,
+    10,
+    11
+   ],
+   "autouv": 0,
+   "color": 1,
+   "origin": [
+    8.0,
+    9.0,
+    10.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      21,
+      18,
+      23
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      7,
+      12,
+      8,
+      14
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      7,
+      12,
+      8,
+      14
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      21,
+      18,
+      23
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      10,
+      23,
+      18,
+      24
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      10,
+      23,
+      18,
+      24
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "76ba9c56-9b15-5c4e-991d-34352cf8f31f"
+  },
+  {
+   "name": "Язычок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    6,
+    7,
+    10
+   ],
+   "to": [
+    10,
+    8,
+    11
+   ],
+   "autouv": 0,
+   "color": 1,
+   "origin": [
+    8.0,
+    7.5,
+    10.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      26,
+      12,
+      27
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      26,
+      12,
+      27
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "0fceffa7-ed03-537d-903c-d7888b69c617"
+  },
+  {
+   "name": "Ремень",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5,
+    4,
+    10
+   ],
+   "to": [
+    6,
+    8,
+    11
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    6.0,
+    10.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "15c09689-4dd3-5e1c-93d2-bf1d785da31e"
+  },
+  {
+   "name": "Накладка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5,
+    8,
+    11
+   ],
+   "to": [
+    6,
+    12,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    10.0,
+    11.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      27,
+      12,
+      28
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      27,
+      12,
+      28
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "c298a66a-4641-57e4-8555-f5970d405c6c"
+  },
+  {
+   "name": "Лямка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5,
+    12,
+    6
+   ],
+   "to": [
+    6,
+    13,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    12.5,
+    9.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      12,
+      17,
+      13
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      12,
+      17,
+      13
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      26,
+      1,
+      32
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      26,
+      1,
+      32
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "af9ad791-e18e-56bc-ba81-bc0a87f73de3"
+  },
+  {
+   "name": "Шлёвка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5,
+    6.5,
+    11
+   ],
+   "to": [
+    6,
+    8.0,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    7.25,
+    11.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      5,
+      12,
+      7,
+      14
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      5,
+      12,
+      7,
+      14
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "21c9a9a4-3945-5f3a-bc59-632c06c81f11"
+  },
+  {
+   "name": "Рамка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4.5,
+    7,
+    12
+   ],
+   "to": [
+    6.5,
+    7.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    7.25,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "5ca207dc-48c4-5662-a648-ea435ab0e6a6"
+  },
+  {
+   "name": "Рамка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4.5,
+    8.5,
+    12
+   ],
+   "to": [
+    6.5,
+    9.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.5,
+    8.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "7ea253b2-1ca6-5573-a109-f1ff3a1c0ea9"
+  },
+  {
+   "name": "Стойка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4.5,
+    7.5,
+    12
+   ],
+   "to": [
+    5.0,
+    8.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    4.75,
+    8.0,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "c03bad1a-2216-5630-9a0b-721132c5587a"
+  },
+  {
+   "name": "Стойка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    6.0,
+    7.5,
+    12
+   ],
+   "to": [
+    6.5,
+    8.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    6.25,
+    8.0,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ff4269b2-984f-5f3b-9416-7aa0be357810"
+  },
+  {
+   "name": "Язычок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5.0,
+    7.5,
+    12
+   ],
+   "to": [
+    5.5,
+    8.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.25,
+    7.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "5489d5fd-c25d-5606-be3a-28a1fe53d574"
+  },
+  {
+   "name": "Заклёпка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    5,
+    10.5,
+    12
+   ],
+   "to": [
+    5.5,
+    11.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    5.25,
+    10.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ee4f6534-142c-55ac-8ef8-35d8979c3081"
+  },
+  {
+   "name": "Ремень",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10,
+    4,
+    10
+   ],
+   "to": [
+    11,
+    8,
+    11
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    6.0,
+    10.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      9,
+      28,
+      10,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "e21c9b47-1937-51f1-a529-f967b2b52767"
+  },
+  {
+   "name": "Накладка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10,
+    8,
+    11
+   ],
+   "to": [
+    11,
+    12,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    10.0,
+    11.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      12,
+      11,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      27,
+      12,
+      28
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      27,
+      12,
+      28
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "18bc7a63-8083-59d5-9ae3-db5e0986c639"
+  },
+  {
+   "name": "Лямка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10,
+    12,
+    6
+   ],
+   "to": [
+    11,
+    13,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    12.5,
+    9.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      12,
+      17,
+      13
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      12,
+      17,
+      13
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      26,
+      1,
+      32
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      26,
+      1,
+      32
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "8f5f78af-5c26-5c84-a473-0bb8d255ba27"
+  },
+  {
+   "name": "Шлёвка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10,
+    6.5,
+    11
+   ],
+   "to": [
+    11,
+    8.0,
+    12
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    7.25,
+    11.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      4,
+      10,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      5,
+      12,
+      7,
+      14
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      5,
+      12,
+      7,
+      14
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "e1dc8b16-ed47-5c2e-b7f8-a035f003911f"
+  },
+  {
+   "name": "Рамка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    9.5,
+    7,
+    12
+   ],
+   "to": [
+    11.5,
+    7.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    7.25,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ad55b384-7473-522a-9064-c97897bc16bd"
+  },
+  {
+   "name": "Рамка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    9.5,
+    8.5,
+    12
+   ],
+   "to": [
+    11.5,
+    9.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.5,
+    8.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      14,
+      15,
+      15
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "fdec27cc-9cdb-5aae-816e-3446bbc4f068"
+  },
+  {
+   "name": "Стойка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    9.5,
+    7.5,
+    12
+   ],
+   "to": [
+    10.0,
+    8.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    9.75,
+    8.0,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "9e8a0366-0c8b-5648-bd2d-82018b52cd57"
+  },
+  {
+   "name": "Стойка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    11.0,
+    7.5,
+    12
+   ],
+   "to": [
+    11.5,
+    8.5,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    11.25,
+    8.0,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      0,
+      13,
+      1
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "8c8d1389-5d33-5326-b6b6-e9626d8424b4"
+  },
+  {
+   "name": "Язычок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10.0,
+    7.5,
+    12
+   ],
+   "to": [
+    10.5,
+    8.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.25,
+    7.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "e0c540f7-15fb-5e94-89c5-71720fe03294"
+  },
+  {
+   "name": "Заклёпка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    10,
+    10.5,
+    12
+   ],
+   "to": [
+    10.5,
+    11.0,
+    12.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    10.25,
+    10.75,
+    12.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "ecde1e0d-77b3-5784-acac-86b90bb5a58c"
+  },
+  {
+   "name": "Уголок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4,
+    3,
+    11
+   ],
+   "to": [
+    5,
+    4,
+    11.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    4.5,
+    3.5,
+    11.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      30,
+      12,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      30,
+      12,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      16,
+      13,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      16,
+      13,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "013270a2-6f31-5516-af0a-6ce5a7747b00"
+  },
+  {
+   "name": "Заклёпка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    4.5,
+    3.5,
+    11.5
+   ],
+   "to": [
+    5.0,
+    4.0,
+    12.0
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    4.75,
+    3.75,
+    11.75
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "4946e07c-7f58-5a68-9c9b-0a95ca737da0"
+  },
+  {
+   "name": "Уголок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    11,
+    3,
+    11
+   ],
+   "to": [
+    12,
+    4,
+    11.5
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    11.5,
+    3.5,
+    11.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      30,
+      12,
+      32
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      24,
+      9,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      30,
+      12,
+      32
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      16,
+      13,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      16,
+      13,
+      17
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "afb90c48-0c17-5ea2-84d9-dfc73abc90dc"
+  },
+  {
+   "name": "Заклёпка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    11.5,
+    3.5,
+    11.5
+   ],
+   "to": [
+    12.0,
+    4.0,
+    12.0
+   ],
+   "autouv": 0,
+   "color": 2,
+   "origin": [
+    11.75,
+    3.75,
+    11.75
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "6f15e71d-e9a1-5c2f-8833-9cc5392dc7f8"
+  },
+  {
+   "name": "Карман",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    2,
+    4,
+    6
+   ],
+   "to": [
+    4,
+    8,
+    10
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    3.0,
+    6.0,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      12,
+      10,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      12,
+      10,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      8,
+      16,
+      10,
+      20
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      8,
+      20,
+      10,
+      24
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "c918be26-2b67-5ffd-bfe3-5aa072794a0b"
+  },
+  {
+   "name": "Клапан",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    2,
+    8,
+    6
+   ],
+   "to": [
+    4,
+    9,
+    10
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    3.0,
+    8.5,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      17,
+      13,
+      18
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      17,
+      13,
+      18
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      9,
+      24,
+      11,
+      28
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      24,
+      11,
+      28
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "1cb151d5-67d3-5694-b7d9-116b2d035113"
+  },
+  {
+   "name": "Язычок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    2.5,
+    7,
+    10
+   ],
+   "to": [
+    3.5,
+    8.5,
+    10.5
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    3.0,
+    7.75,
+    10.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      4,
+      12,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      16,
+      11,
+      19
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      10,
+      16,
+      11,
+      19
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      4,
+      12,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      18,
+      13,
+      19
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      24,
+      13,
+      25
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "a9dbb684-05d3-57d6-b010-bababd0194bb"
+  },
+  {
+   "name": "Кнопка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    3,
+    7.5,
+    10.5
+   ],
+   "to": [
+    3.5,
+    8.0,
+    11.0
+   ],
+   "autouv": 0,
+   "color": 3,
+   "origin": [
+    3.25,
+    7.75,
+    10.75
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "097e0c3d-3050-5338-8b30-4fc896e5856e"
+  },
+  {
+   "name": "Карман",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    12,
+    4,
+    6
+   ],
+   "to": [
+    14,
+    8,
+    10
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    13.0,
+    6.0,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      8,
+      12,
+      10,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      8,
+      12,
+      10,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      8,
+      16,
+      10,
+      20
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      8,
+      20,
+      10,
+      24
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "db1b8b81-945b-5395-92f8-c7f73071ec09"
+  },
+  {
+   "name": "Клапан",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    12,
+    8,
+    6
+   ],
+   "to": [
+    14,
+    9,
+    10
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    13.0,
+    8.5,
+    8.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      17,
+      13,
+      18
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      13,
+      15,
+      14
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      17,
+      13,
+      18
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      9,
+      24,
+      11,
+      28
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      9,
+      24,
+      11,
+      28
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "787e1707-4402-5701-b525-b3d15d9e9444"
+  },
+  {
+   "name": "Язычок",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    12.5,
+    7,
+    10
+   ],
+   "to": [
+    13.5,
+    8.5,
+    10.5
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    13.0,
+    7.75,
+    10.25
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      10,
+      4,
+      12,
+      7
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      10,
+      16,
+      11,
+      19
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      10,
+      16,
+      11,
+      19
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      10,
+      4,
+      12,
+      7
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      18,
+      13,
+      19
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      24,
+      13,
+      25
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "9b7e5357-5fa4-5cd3-a712-c9269ff09c77"
+  },
+  {
+   "name": "Кнопка",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    13,
+    7.5,
+    10.5
+   ],
+   "to": [
+    13.5,
+    8.0,
+    11.0
+   ],
+   "autouv": 0,
+   "color": 4,
+   "origin": [
+    13.25,
+    7.75,
+    10.75
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      12,
+      1,
+      13,
+      2
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "caad0fb2-5663-549e-8cf1-213b9fc54aaf"
+  },
+  {
+   "name": "Опора",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    6,
+    12,
+    6
+   ],
+   "to": [
+    7,
+    13,
+    7
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    6.5,
+    12.5,
+    6.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      2,
+      13,
+      3
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      2,
+      13,
+      3
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "bc38362d-136c-5a8f-8ec0-4e003db1c4e7"
+  },
+  {
+   "name": "Опора",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    9,
+    12,
+    6
+   ],
+   "to": [
+    10,
+    13,
+    7
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    9.5,
+    12.5,
+    6.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      2,
+      13,
+      3
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      12,
+      2,
+      13,
+      3
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "41bfbbd2-9c90-58c2-a736-beacd6642915"
+  },
+  {
+   "name": "Рукоять",
+   "box_uv": false,
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "shade": true,
+   "light_emission": 0,
+   "allow_mirror_modeling": true,
+   "from": [
+    6,
+    13,
+    6
+   ],
+   "to": [
+    10,
+    14,
+    7
+   ],
+   "autouv": 0,
+   "color": 5,
+   "origin": [
+    8.0,
+    13.5,
+    6.5
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      11,
+      15,
+      15,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11,
+      25,
+      12,
+      26
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      11,
+      15,
+      15,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      11,
+      15,
+      15,
+      16
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      11,
+      15,
+      15,
+      16
+     ],
+     "texture": 0
+    }
+   },
+   "type": "cube",
+   "uuid": "63b5b6ed-4f34-57a0-b248-c5f3910f4a6c"
+  }
+ ],
+ "groups": [
+  {
+   "uuid": "06481b3c-fb5e-5d6d-98a2-1ffa828772c3",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "name": "Корпус",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  },
+  {
+   "uuid": "a500fa99-4787-5932-8d48-70c59de69d8d",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 1,
+   "name": "Клапан",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  },
+  {
+   "uuid": "cbf42ccd-13e0-54d0-b624-5e3255651039",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 2,
+   "name": "Застёжки",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  },
+  {
+   "uuid": "3aa871f8-541c-597f-95b3-55b8c024af4e",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 3,
+   "name": "Боковой карман I",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  },
+  {
+   "uuid": "9ddafd4c-30ad-5fa7-b5ec-d61f5e6c1c1e",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 4,
+   "name": "Боковой карман II",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  },
+  {
+   "uuid": "252b9e33-2752-5c81-b0fd-31c2845da2fe",
+   "export": true,
+   "locked": false,
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 5,
+   "name": "Ручка",
+   "children": [],
+   "reset": false,
+   "shade": true,
+   "mirror_uv": false,
+   "selected": false,
+   "visibility": true,
+   "autouv": 0,
+   "isOpen": false,
+   "primary_selected": false
+  }
+ ],
+ "outliner": [
+  {
+   "uuid": "06481b3c-fb5e-5d6d-98a2-1ffa828772c3",
+   "isOpen": false,
+   "children": [
+    "4dd02159-45a0-581a-9d02-fb82c1eda9c8",
+    "0b6a6ca7-5c4a-5807-b503-d620221d219d"
+   ]
+  },
+  {
+   "uuid": "a500fa99-4787-5932-8d48-70c59de69d8d",
+   "isOpen": false,
+   "children": [
+    "07787a65-227d-51d1-9484-2b4a008331a1",
+    "76ba9c56-9b15-5c4e-991d-34352cf8f31f",
+    "0fceffa7-ed03-537d-903c-d7888b69c617"
+   ]
+  },
+  {
+   "uuid": "cbf42ccd-13e0-54d0-b624-5e3255651039",
+   "isOpen": false,
+   "children": [
+    "15c09689-4dd3-5e1c-93d2-bf1d785da31e",
+    "c298a66a-4641-57e4-8555-f5970d405c6c",
+    "af9ad791-e18e-56bc-ba81-bc0a87f73de3",
+    "21c9a9a4-3945-5f3a-bc59-632c06c81f11",
+    "5ca207dc-48c4-5662-a648-ea435ab0e6a6",
+    "7ea253b2-1ca6-5573-a109-f1ff3a1c0ea9",
+    "c03bad1a-2216-5630-9a0b-721132c5587a",
+    "ff4269b2-984f-5f3b-9416-7aa0be357810",
+    "5489d5fd-c25d-5606-be3a-28a1fe53d574",
+    "ee4f6534-142c-55ac-8ef8-35d8979c3081",
+    "e21c9b47-1937-51f1-a529-f967b2b52767",
+    "18bc7a63-8083-59d5-9ae3-db5e0986c639",
+    "8f5f78af-5c26-5c84-a473-0bb8d255ba27",
+    "e1dc8b16-ed47-5c2e-b7f8-a035f003911f",
+    "ad55b384-7473-522a-9064-c97897bc16bd",
+    "fdec27cc-9cdb-5aae-816e-3446bbc4f068",
+    "9e8a0366-0c8b-5648-bd2d-82018b52cd57",
+    "8c8d1389-5d33-5326-b6b6-e9626d8424b4",
+    "e0c540f7-15fb-5e94-89c5-71720fe03294",
+    "ecde1e0d-77b3-5784-acac-86b90bb5a58c",
+    "013270a2-6f31-5516-af0a-6ce5a7747b00",
+    "4946e07c-7f58-5a68-9c9b-0a95ca737da0",
+    "afb90c48-0c17-5ea2-84d9-dfc73abc90dc",
+    "6f15e71d-e9a1-5c2f-8833-9cc5392dc7f8"
+   ]
+  },
+  {
+   "uuid": "3aa871f8-541c-597f-95b3-55b8c024af4e",
+   "isOpen": false,
+   "children": [
+    "c918be26-2b67-5ffd-bfe3-5aa072794a0b",
+    "1cb151d5-67d3-5694-b7d9-116b2d035113",
+    "a9dbb684-05d3-57d6-b010-bababd0194bb",
+    "097e0c3d-3050-5338-8b30-4fc896e5856e"
+   ]
+  },
+  {
+   "uuid": "9ddafd4c-30ad-5fa7-b5ec-d61f5e6c1c1e",
+   "isOpen": false,
+   "children": [
+    "db1b8b81-945b-5395-92f8-c7f73071ec09",
+    "787e1707-4402-5701-b525-b3d15d9e9444",
+    "9b7e5357-5fa4-5cd3-a712-c9269ff09c77",
+    "caad0fb2-5663-549e-8cf1-213b9fc54aaf"
+   ]
+  },
+  {
+   "uuid": "252b9e33-2752-5c81-b0fd-31c2845da2fe",
+   "isOpen": false,
+   "children": [
+    "bc38362d-136c-5a8f-8ec0-4e003db1c4e7",
+    "41bfbbd2-9c90-58c2-a736-beacd6642915",
+    "63b5b6ed-4f34-57a0-b248-c5f3910f4a6c"
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "name": "01_wayfarer.png",
+   "folder": "item",
+   "namespace": "rpgear",
+   "id": "0",
+   "group": "",
+   "width": 32,
+   "height": 32,
+   "uv_width": 32,
+   "uv_height": 32,
+   "particle": false,
+   "use_as_default": false,
+   "layers_enabled": false,
+   "sync_to_project": "",
+   "render_mode": "default",
+   "render_sides": "auto",
+   "pbr_channel": "color",
+   "frame_time": 1,
+   "frame_order_type": "loop",
+   "frame_order": "",
+   "frame_interpolate": false,
+   "visible": true,
+   "internal": true,
+   "saved": false,
+   "uuid": "a4f4810b-b89f-51d7-89dc-2b8d0817610f",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAC2klEQVR4nLVXTWhTQRCeTZagplZSW1osqaFqbf0BDyKaWrSoPXoVEQ8eBT0I3oRexLNeFUEPgkIvXqUIVfEPPHiwVoPR16rFkphg2pj618q3ySybZ14qzfSDl53dzct8++3M7EYd2ty9SHVwPNlq7acTebp+c5DU9muKhBBKxMIU9AC3n2Stc4P4EElC42Njyyra0L6apmdKVZNevmiIYHxfX8y0w8cuyhMA/M4ZXv4PEc3TZG7e2PffvReTHwixAQcuoAhwYFPUKLQQVpTcspakoV1nbEMNPJDfEgsr+pQvyRPwIDEHmE8JzHEwfi78ppWAWioNa0EyDjSvsNaqg4NyBdPQyxdNH+AxbAuPYV4SIdc5ByPHgTvGhKSh3aDjWsC5D3KogOibouRLVbEgTMTCVmJX7oG+9ZTOfbfkPnz7UfNHbjxLqYZjYLKyOl490ObNUaZUdor5Cyd22hc/ejkavDLWcDaoc/1b66ZhrCliyeEkrHpZ4FTUPW3B5TWVmbU2VBo+/9z2paqiZqM30UTxRAuNjk3RkYNdZQIj4yby8UTWaDp5docZl7wPaDh29xV9tICrzq2HXyjZ22HnxAi88eaMU279WxArRWz/0p1X4meCQhAGxQEIFH4uGHt35zpLEFsFsBogf/ruC7XsGEg5weYHbkLAr0KZCDt2Fav3fsNZMF2pjihKvHLAtY8S0eXHb5dHIJWZtcHmSszyciHCioNQb25JAuSkIDvl1o2Bgf5qBaSgefVw6pJgoPqlR7NmHFnQaO3/h0DKCSCW0t2WmZfjRNRuvyPpHFCn9vYsTmXr5/bVM7usMhIHkAuNwvK/V7BHE19JGmpoW/fi/ng08AsP0kXqatW0p6PZ9N1q2UgBYoQ6m7U5bv1/TNwrGJdfdg7HUhmhoEA8Wr4R8W0Iq+ZtwRaEI0T3Rg6XXxA8CQFTB/C3y1y3Ki0k58ILG0A2pF/LnoT43b+u9HcbhDvWFwAAAABJRU5ErkJggg=="
+  }
+ ]
+}

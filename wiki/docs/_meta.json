@@ -1,0 +1,18 @@
+{
+  "getting-started.mdx": "Installation and first steps",
+  "controls.mdx": "Inventory controls",
+  "player-settings.mdx": "Player settings",
+  "appearance.mdx": "Bag appearance",
+  "themes.mdx": "Themes and resource packs",
+  "server.mdx": "Server configuration",
+  "recipes.mdx": "Bags and recipes",
+  "curios.mdx": "The 14 Curios slots",
+  "commands.mdx": "Commands and permissions",
+  "administration.mdx": "Player inventories and offline edits",
+  "slot-rewards.mdx": "Granting and revoking slots",
+  "cosmetics.mdx": "Trinkets and skins",
+  "custom-skins.mdx": "Custom skins in Blockbench",
+  "ftb-quests.mdx": "FTB Quests",
+  "compatibility.mdx": "Compatibility and languages",
+  "recovery.mdx": "Graves and recovery"
+}

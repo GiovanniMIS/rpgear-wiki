@@ -1,0 +1,77 @@
+# Trinkets and skins
+
+Manual grants require permission level 2. Target an online player, a selector or yourself with `@s`. In the console omit the slash and replace `@s` with a name. The player chooses [where to attach a reward]($appearance).
+
+## Grant from your hand, an item ID or a block ID
+
+Hold an item in your main hand and run the first command. When granting to another player, `hand` uses the command issuer’s hand. Press Tab for ID suggestions in the other examples.
+
+```mcfunction
+/rpgear rewards @s grant hand gold 1.25
+/rpgear rewards @s grant item minecraft:diamond copper 0.75
+/rpgear rewards @s grant block minecraft:crafting_table none 0.9
+/rpgear rewards @s grant item farmersdelight:iron_knife iron 1
+/rpgear rewards @s grant block farmersdelight:carrot_crate gold 0.85
+/rpgear rewards @s list
+/rpgear rewards @s revoke hand
+/rpgear rewards @s revoke item minecraft:diamond
+/rpgear rewards @s revoke block minecraft:crafting_table
+```
+
+| Argument | Result |
+| --- | --- |
+| `hand` or `item` | Standard item model. Both refer to the same source for a given item |
+| `block` | Default block state. Falls back to the item form for special renderers |
+| `iron`, `copper`, `gold` | Iron, copper or gold chain |
+| `none` | Fixed decoration without a chain |
+| `0.25` to `2` | Scale from 25% to 200%. Use a decimal point. Chain length stays the same |
+
+Defaults are iron and 100%. Specify the chain before the scale. Granting the same source manually again updates its appearance on the current mount. Revoke by source. Quest entitlements are tracked separately.
+
+Only the item type is used. Container contents, enchantments, custom names and the original item stay with the owner. Air, unknown IDs and blocks without a regular model or item form are unsupported. Styled IDs have a 128-character limit. Examples using `farmersdelight` require Farmer’s Delight.
+
+![Left to right, diamond on gold, knife on copper and a fixed crate](@rpgear:gui/wear_en)
+
+## Built-in rewards
+
+| ID | Reward | Unlock |
+| --- | --- | --- |
+| `rotten_flesh` | Rotten flesh charm | 1,000 zombies |
+| `zombie_head` | Zombie head | 100,000 zombies |
+| `baby_zombie` | Baby zombie | 1,000,000 zombies |
+| `straps` | Straps | Manual grant |
+| `studs` | Studs | Manual grant |
+| `diamond_buckle` | Diamond buckle | Manual grant |
+
+```mcfunction
+/rpgear rewards @s grant zombie_head
+/rpgear rewards @s revoke zombie_head
+/rpgear rewards @s grant all
+/rpgear rewards @s revoke all
+```
+
+`grant all` grants the six built-ins. `revoke all` clears all manual trinket grants including items and blocks. Earned rewards remain. The manual grant limit is 512. Only built-in IDs may omit `rpgear:`.
+
+## Backpack skins
+
+![Wayfarer, Ranger, Cartographer, Lamplighter, Herbalist and Arcanist](@rpgear:gui/backpacks)
+
+| Skin | ID | Requirement |
+| --- | --- | --- |
+| Classic | `classic` | Free |
+| Wayfarer | `wayfarer` | Free |
+| Ranger | `ranger` | `minecraft:adventure/sniper_duel` |
+| Cartographer | `cartographer` | `minecraft:adventure/adventuring_time` |
+| Lamplighter | `lamplighter` | `minecraft:nether/explore_nether` |
+| Herbalist | `herbalist` | `minecraft:husbandry/balanced_diet` |
+| Arcanist | `arcanist` | `minecraft:nether/all_effects` |
+
+```mcfunction
+/rpgear skins @s list
+/rpgear skins @s grant arcanist
+/rpgear skins @s revoke arcanist
+/rpgear skins @s grant all
+/rpgear skins @s revoke all
+```
+
+The first two skins are always available. Revocation removes manual access only. Players keep skins earned through advancements or [quests]($ftb-quests). [Customize a backpack]($custom-skins).

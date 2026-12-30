@@ -1,0 +1,16 @@
+#RPGear settings
+[inventory]
+	#Number of extra inventory rows (1-6). Existing inventories grow to this size, but are never shrunk automatically.
+	# Default: 3
+	# Range: 1 ~ 6
+	rows = 3
+	#Keep extra inventory contents after death.
+	keepOnDeath = false
+	#Drop extra inventory contents on death when keepOnDeath is false. If false, the contents are deleted.
+	dropOnDeath = true
+	#Block items from the rpgear:blacklisted item tag (shulker boxes by default).
+	disallowContainerItems = true
+	#Show the sort button in the extra inventory screen.
+	showSortButton = true
+	#Additional item ids that may never be stored in the extra inventory.
+	blacklist = []

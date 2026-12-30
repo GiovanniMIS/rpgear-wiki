@@ -1,0 +1,56 @@
+# Custom skins in Blockbench
+
+In RPGear 1.1.23 a resource pack replaces a built-in backpack for everyone using the pack. Its ID and unlock condition stay the same. This example uses the free `wayfarer` skin.
+
+In the wiki repository, open `examples`. Download `RPGear-Wayfarer.zip` for the game and `Wayfarer.bbmodel` for editing.
+
+## Replace a texture
+
+1. Open the RPGear JAR as a ZIP and copy `assets/rpgear/textures/item/looks/wayfarer.png` to a new pack using the same path. Leave the original JAR intact.
+2. If the UV layout changes, update `wayfarer_dye.png` too. This is the neutral texture for dyeing. Keep square pixels and a 32×32 atlas for this template.
+3. Create `pack.mcmeta` at the ZIP root alongside `assets`.
+
+```json
+{"pack":{"pack_format":34,"description":"RPGear | Wayfarer"}}
+```
+
+## Change the model
+
+Open `Wayfarer.bbmodel` from the example files or import the Java item model from the JAR. Save an editable Blockbench copy. Export **Java Block/Item** for the game. Check alignment around the center (8, 8, 8).
+
+Example ZIP structure
+
+```text
+pack.mcmeta
+assets/rpgear/models/item/looks/wayfarer.json
+assets/rpgear/textures/item/looks/wayfarer.png
+assets/rpgear/textures/item/looks/wayfarer_dye.png
+```
+
+Keep the material names on export. Check a leather face and a trim face in the JSON, then apply the same fields to the other faces by material.
+
+```json
+{
+  "north": {"texture":"#leather","uv":[0,0,4,4],"tintindex":0},
+  "south": {"texture":"#trim","uv":[4,0,8,4],"tintindex":1},
+  "up": {"texture":"#fixed","uv":[8,0,12,4]}
+}
+```
+
+The example is a `faces` fragment. Metal and other fixed parts use `#fixed` without a `tintindex`. In the base model, `textures` defines `fixed`, `leather`, `trim` and `particle`. For Wayfarer all four point to `rpgear:item/looks/wayfarer`.
+
+The built-in `wayfarer_1.json`, `wayfarer_2.json` and `wayfarer_3.json` inherit the geometry and switch leather, trim or both to `wayfarer_dye`. Keep these names to reuse the variants from the JAR.
+
+## Check in game
+
+Put the ZIP in `resourcepacks`, enable it, press **F3 + T** and select Wayfarer in Bag appearance. Compare the default finish with a dyed one. Rotate the model to check the pockets and attachment points.
+
+![Wayfarer replacement with brass buckles](@rpgear:gui/replacement_en)
+
+![The same model with dyed leather and trim](@rpgear:gui/dyed_en)
+
+## A new reward ID
+
+A separate skin with its own ID requires a mod build. `BackpackSkins.IDS` defines persisted indices. Append the new ID and a matching `GOALS` entry, add the model and dye variants, translate `rpgear.skin.<id>` and add mounts in `BackpackTrophies`. Check the packed field capacity, existing player saves, commands and FTB rewards. In 1.1.23 a ZIP alone cannot register a new ID.
+
+Custom trinkets use [item or block IDs]($cosmetics). Since 1.1.20 the mod ignores old trinket definitions from packs.

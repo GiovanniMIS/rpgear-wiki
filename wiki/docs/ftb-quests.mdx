@@ -1,0 +1,79 @@
+# FTB Quests
+
+In the quest editor select **Add Reward** and search for **RPGear**. Disable **Team Reward** for individual progression. Save, complete the quest and claim the reward. Screenshots use FTB Quests 2101.1.42 on NeoForge 1.21.1.
+
+Each screenshot is followed by the equivalent **Command** reward. Use one method per grant to avoid doubling the amount. For command rewards, use permission level 2 and run as the recipient (`@s`).
+
+## 1. Inventory slots
+
+Enter `3`. A base of 6 becomes 9 before bag bonuses. The base is capped at 54.
+
+![RPGear · Inventory slots](@rpgear:gui/ftb_main_en)
+
+```mcfunction
+/rpgear reward @s main 3
+```
+
+## 2. Personal slots
+
+Enter `2`. A player starting at zero can use two slots even without wearing a personal bag. The base is capped at 18.
+
+![RPGear · Personal slots](@rpgear:gui/ftb_personal_en)
+
+```mcfunction
+/rpgear reward @s personal 2
+```
+
+## 3. Unlock a relic slot
+
+Include position 5 in `lockedEquipment` beforehand. Select slot `5` from the [Curios map]($curios). This opens the existing position. Unlocking it twice still gives one slot.
+
+![RPGear · Unlock a relic slot](@rpgear:gui/ftb_unlock_en)
+
+```mcfunction
+/rpgear reward @s unlock 5
+```
+
+## 4. Extra Curios slots
+
+Select `ring` and set the amount to `1`. Open the side panel with the **C** button. You gain one ring slot beyond the 14 standard positions. The limit is 64 extra slots per type.
+
+![RPGear · Extra Curios slots](@rpgear:gui/ftb_extra_en)
+
+```mcfunction
+/rpgear reward @s extra ring 1
+```
+
+## 5. Trinket
+
+Pick the carrot crate from Farmer’s Delight, enable 3D block rendering, set `125` % and select a gold chain. Without Farmer’s Delight use `minecraft:crafting_table`. For the standard item model disable 3D blocks and use `item` in the command. Choose iron, copper, gold or no chain. Sizes of 25–200 % correspond to multipliers of `0.25` to `2`. The reward unlocks a wearable decoration. The item and its contents stay out of the player’s inventory.
+
+![RPGear · Trinket](@rpgear:gui/ftb_trinket_en)
+
+```mcfunction
+/rpgear rewards @s grant block farmersdelight:carrot_crate gold 1.25
+```
+
+## 6. Backpack skin
+
+Select Arcanist (`arcanist`). You can pick any of five locked skins. Classic and Wayfarer are available immediately. Add both rewards to a single quest to give a skin and a trinket together.
+
+![RPGear · Backpack skin](@rpgear:gui/ftb_skin_en)
+
+```mcfunction
+/rpgear skins @s grant arcanist
+```
+
+## Verification and reset
+
+After claiming, check `/rpgear status Alex`, `/rpgear rewards Alex list` and `/rpgear skins Alex list`. Select decorations in the [appearance menu]($appearance). Access survives death, reconnects and server restarts.
+
+Manually resetting a quest, chapter or all progress in FTB Quests revokes the slots granted by the affected rewards. This covers native RPGear rewards and `/rpgear reward @s ...` commands executed during a claim. Shared grants are reversed for the actual recipient. Automatic repeat cycles keep accumulated rewards until a manual reset.
+
+If two quests unlock the same slot, it stays unlocked until both are reset. Manual grants are preserved. Editing a reward later does not change how much is revoked. Inventory overflow goes into the RPGear reserve and returns as space becomes available. Equipment in a locked slot can be removed. Revoked extra Curios slots disappear once empty.
+
+Personal items that no longer fit stay in a protected reserve until personal slots become available. Resetting the quest removes the trinket and returns a locked skin to Classic. Access from another quest, advancement or manual grant remains valid. Variants of the same trinket are tracked separately.
+
+If FTB resets progress while a player is offline, RPGear applies the changes at next login. In FTB Quests 2101.1.42, `change_progress` may fail to find an offline player. In that case the reset did not run. Retry when the player joins or use an FTB integration with access to team data by UUID.
+
+[Manual slot revocation]($slot-rewards) · [Cosmetic commands]($cosmetics)

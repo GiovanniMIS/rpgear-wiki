@@ -1,0 +1,193 @@
+[startingSlots]
+	# Default: 6
+	# Range: 0 ~ 54
+	main = 6
+	# Default: 0
+	# Range: 0 ~ 18
+	personal = 0
+	# Fixed relic slots initially locked (1-14). Example: [1, 5, 14]
+	lockedEquipment = []
+
+[equipment]
+	slot1 = "head"
+	slot2 = "necklace"
+	slot3 = "necklace"
+	slot4 = "back"
+	slot5 = "ring"
+	slot6 = "hands"
+	slot7 = "hands"
+	slot8 = "bracelet"
+	slot9 = "belt"
+	slot10 = "ring"
+	slot11 = "feet"
+	slot12 = "feet"
+	slot13 = "auto"
+	slot14 = "charm"
+
+	[bags.backpack_6]
+		# Default: 6
+		# Range: 1 ~ 63
+		slots = 6
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:leather", "minecraft:string", "minecraft:leather", "minecraft:chest", "minecraft:leather", "minecraft:leather", "minecraft:leather", "minecraft:leather"]
+
+	[bags.backpack_12]
+		# Default: 12
+		# Range: 1 ~ 63
+		slots = 12
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:copper_ingot", "minecraft:string", "minecraft:leather", "rpgear:backpack_6", "minecraft:leather", "minecraft:leather", "minecraft:copper_ingot", "minecraft:leather"]
+
+	[bags.backpack_18]
+		# Default: 18
+		# Range: 1 ~ 63
+		slots = 18
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:iron_ingot", "minecraft:string", "minecraft:leather", "rpgear:backpack_12", "minecraft:leather", "minecraft:leather", "minecraft:iron_ingot", "minecraft:leather"]
+
+	[bags.backpack_24]
+		# Default: 24
+		# Range: 1 ~ 63
+		slots = 24
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:gold_ingot", "minecraft:string", "minecraft:leather", "rpgear:backpack_18", "minecraft:leather", "minecraft:leather", "minecraft:gold_ingot", "minecraft:leather"]
+
+	[bags.backpack_30]
+		# Default: 30
+		# Range: 1 ~ 63
+		slots = 30
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:lapis_lazuli", "minecraft:string", "minecraft:leather", "rpgear:backpack_24", "minecraft:leather", "minecraft:leather", "minecraft:lapis_lazuli", "minecraft:leather"]
+
+	[bags.backpack_36]
+		# Default: 36
+		# Range: 1 ~ 63
+		slots = 36
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:emerald", "minecraft:string", "minecraft:leather", "rpgear:backpack_30", "minecraft:leather", "minecraft:leather", "minecraft:emerald", "minecraft:leather"]
+
+	[bags.backpack_42]
+		# Default: 42
+		# Range: 1 ~ 63
+		slots = 42
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:diamond", "minecraft:string", "minecraft:leather", "rpgear:backpack_36", "minecraft:leather", "minecraft:leather", "minecraft:diamond", "minecraft:leather"]
+
+	[bags.backpack_48]
+		# Default: 48
+		# Range: 1 ~ 63
+		slots = 48
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:amethyst_shard", "minecraft:string", "minecraft:leather", "rpgear:backpack_42", "minecraft:leather", "minecraft:leather", "minecraft:amethyst_shard", "minecraft:leather"]
+
+	[bags.backpack_54]
+		# Default: 54
+		# Range: 1 ~ 63
+		slots = 54
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:netherite_ingot", "minecraft:string", "minecraft:leather", "rpgear:backpack_48", "minecraft:leather", "minecraft:leather", "minecraft:netherite_ingot", "minecraft:leather"]
+
+	[bags.hipbag_4]
+		# Default: 4
+		# Range: 1 ~ 63
+		slots = 4
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:leather", "minecraft:string", "minecraft:leather", "minecraft:rabbit_hide", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_8]
+		# Default: 8
+		# Range: 1 ~ 63
+		slots = 8
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:copper_ingot", "minecraft:string", "minecraft:leather", "rpgear:hipbag_4", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_12]
+		# Default: 12
+		# Range: 1 ~ 63
+		slots = 12
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:iron_ingot", "minecraft:string", "minecraft:leather", "rpgear:hipbag_8", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_16]
+		# Default: 16
+		# Range: 1 ~ 63
+		slots = 16
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:gold_ingot", "minecraft:string", "minecraft:leather", "rpgear:hipbag_12", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_20]
+		# Default: 20
+		# Range: 1 ~ 63
+		slots = 20
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:lapis_lazuli", "minecraft:string", "minecraft:leather", "rpgear:hipbag_16", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_24]
+		# Default: 24
+		# Range: 1 ~ 63
+		slots = 24
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:emerald", "minecraft:string", "minecraft:leather", "rpgear:hipbag_20", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_28]
+		# Default: 28
+		# Range: 1 ~ 63
+		slots = 28
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:diamond", "minecraft:string", "minecraft:leather", "rpgear:hipbag_24", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_32]
+		# Default: 32
+		# Range: 1 ~ 63
+		slots = 32
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:amethyst_shard", "minecraft:string", "minecraft:leather", "rpgear:hipbag_28", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.hipbag_36]
+		# Default: 36
+		# Range: 1 ~ 63
+		slots = 36
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["minecraft:string", "minecraft:netherite_ingot", "minecraft:string", "minecraft:leather", "rpgear:hipbag_32", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_3]
+		# Default: 3
+		# Range: 1 ~ 18
+		slots = 3
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:leather", "minecraft:ender_pearl", "minecraft:leather", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_6]
+		# Default: 6
+		# Range: 1 ~ 18
+		slots = 6
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:copper_ingot", "rpgear:personal_bag_3", "minecraft:copper_ingot", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_9]
+		# Default: 9
+		# Range: 1 ~ 18
+		slots = 9
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:iron_ingot", "rpgear:personal_bag_6", "minecraft:iron_ingot", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_12]
+		# Default: 12
+		# Range: 1 ~ 18
+		slots = 12
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:gold_ingot", "rpgear:personal_bag_9", "minecraft:gold_ingot", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_15]
+		# Default: 15
+		# Range: 1 ~ 18
+		slots = 15
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:lapis_lazuli", "rpgear:personal_bag_12", "minecraft:lapis_lazuli", "-", "minecraft:leather", "-"]
+
+	[bags.personal_bag_18]
+		# Default: 18
+		# Range: 1 ~ 18
+		slots = 18
+		#Nine cells, left to right, top to bottom. Use - for empty, #namespace:tag for tags, [] to disable.
+		recipe = ["-", "minecraft:string", "-", "minecraft:emerald", "rpgear:personal_bag_15", "minecraft:emerald", "-", "minecraft:leather", "-"]

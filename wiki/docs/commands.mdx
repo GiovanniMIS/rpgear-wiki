@@ -1,0 +1,35 @@
+# Commands and permissions
+
+Changing slots requires permission level 2 or the server console. Omit the leading slash in the console. `/RPGear` is an alias. Replace Alex with a player’s name or UUID.
+
+| Command | Result |
+| --- | --- |
+| `/rpgear` | Open your own RPG inventory. No operator permission needed |
+| `/rpgear help` | Show help |
+| `/rpgear Alex main` | Check base main slots |
+| `/rpgear Alex main 12` | Set base main slots to 12 |
+| `/rpgear Alex personal +3` | Add 3 personal slots |
+| `/rpgear Alex main -2` | Remove 2 main slots |
+| `/rpgear Alex personal reset` | Inherit the server value for this field |
+| `/rpgear server main 9` | Give everyone 9 base main slots |
+| `/rpgear all personal 3` | Give everyone 3 base personal slots |
+| `/rpgear all equipment 1 ring` | Replace the mask with a ring for everyone |
+| `/rpgear Alex equipment 1 head` | Assign the mask to Alex only |
+| `/rpgear Alex equipment 1 reset` | Use the server type for Alex’s slot 1 |
+| `/rpgear server equipment 1 reset` | Restore the original type of slot 1 for everyone |
+
+You can also write `set 12`, `add 3` and `remove 2` instead of `12`, `+3` and `-2`. The aliases `обычный` and `личный` mean `main` and `personal`. Omit the amount or use `get` to check a value.
+
+`all` and `server` also affect future players. An absolute global assignment or global `reset` clears individual overrides for that field, including offline players. Global increments and decrements shift individual values too. If an online player’s items would no longer fit, the reduction is canceled for the whole group.
+
+## Choosing a command
+
+| Task | Example | Result |
+| --- | --- | --- |
+| Set a base | `/rpgear Alex main set 9` | Sets the base to 9 and replaces previous bonuses in this category |
+| Award slots | `/rpgear reward Alex main 3` | Adds three slots to the base |
+| Revoke slots | `/rpgear revoke Alex main 3` | Removes three awarded slots |
+| Grant a trinket | `/rpgear rewards Alex grant hand gold 1.25` | Uses the item held by the administrator |
+| Unlock a skin | `/rpgear skins Alex grant ranger` | Unlocks Ranger |
+
+Use `reward` for slots and `rewards` for trinkets. See [slot rewards]($slot-rewards), [administration]($administration) and [cosmetic rewards]($cosmetics).

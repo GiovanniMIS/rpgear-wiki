@@ -1,0 +1,24 @@
+# Player inventories and offline edits
+
+Admins with permission level 2 or higher can use a player’s name or UUID in place of `Alex`. For offline players, RPGear loads the last inventory saved in this world.
+
+| Command | What it does |
+| --- | --- |
+| `/rpgear status Alex` | Shows capacity including bags, quest grants by category, and the numbers and types of unlocked and locked relic slots |
+| `/rpgear inspect Alex` | Opens a read-only view that updates live while the player is online |
+| `/rpgear edit Alex` | Lets you rearrange items, take items or give the player items from your own inventory |
+
+You can request a report from the server console. Run the viewer and editor in-game. Spectators only have read access.
+
+**How to transfer items**  
+Select a stack, press **Tab** to switch inventories and click a destination. Left-click to move, merge or swap stacks. Right-click to move one item. **Shift-click** to send items directly to the other player. Press **Esc** to cancel a selection.
+
+You can edit main storage, the hotbar, equipment, bags and Curios slots. The crafting grid, cursor stack and reserve are read-only. If the player moved an item in the meantime, select it again.
+
+The server saves each successful offline transfer immediately. Reopen the editor if the player joins or their save changes. You can also change base capacity and grant or revoke slots for offline players by name or UUID.
+
+Open the inventory directly from the report. Quest totals only include grants linked to quest rewards. Scroll over a section to browse it. Orange markers indicate reserved items. After an offline edit, the previous save is kept at `playerdata/<UUID>.dat_old`.
+
+![Editing a saved inventory](@rpgear:gui/offline)
+
+Offline edits cover slots and inventory. Cosmetic commands require an online player. See [FTB Quests]($ftb-quests) for offline resets.

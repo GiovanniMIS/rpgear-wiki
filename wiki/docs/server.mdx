@@ -1,0 +1,56 @@
+# Server configuration
+
+RPGear has three configuration files. Start the game or server once to generate them. Back up the world, stop the server or exit the game, then edit the existing sections.
+
+| File in `config/` | What it controls |
+| --- | --- |
+| `rpgear-server.toml` | Base capacity, locks, Curios layout, bag bonuses and recipes |
+| `rpgear-client.toml` | [Player settings]($player-settings) |
+| `rpgear-common.toml` | Extra inventory settings and item filters |
+
+The wiki repository contains all three default configuration files under `examples`.
+
+## Example for a new modpack
+
+Start with nine base slots and three personal slots. Gate the mask and first ring behind progression. Edit the existing section in `config/rpgear-server.toml`.
+
+```toml
+[startingSlots]
+main = 9
+personal = 3
+lockedEquipment = [1, 5]
+```
+
+After restart a new player with starter bags has **19 main slots** (9 + 6 + 4) and **3 personal slots**. Positions 1 and 5 are locked. Open the first ring with `/rpgear reward Alex unlock 5` or an [FTB Quests reward]($ftb-quests). The `/reload` command rebuilds recipes from already loaded values. Restart after editing TOML.
+
+### Limits and defaults
+
+| Field | Range | Default |
+| --- | --- | --- |
+| Main base | 0–54 | 6 |
+| Personal base | 0–18 | 0 |
+| Backpack bonus | 1–63 | 6, 12, 18, 24, 30, 36, 42, 48, 54 |
+| Hip bag bonus | 1–63 | 4, 8, 12, 16, 20, 24, 28, 32, 36 |
+| Personal bag bonus | 1–18 | 3, 6, 9, 12, 15, 18 |
+
+The default is `lockedEquipment = []`. Per-player overrides are stored by UUID in `<world>/data/rpgear_rules.dat`. After a reduction in the file, excess items go into reserve and return as slots become available. Use [commands]($commands) for individual overrides.
+
+## Common file
+
+Example section in `rpgear-common.toml`.
+
+```toml
+[inventory]
+rows = 3
+keepOnDeath = false
+dropOnDeath = true
+disallowContainerItems = true
+showSortButton = true
+blacklist = ["minecraft:bundle"]
+```
+
+- `blacklist` defaults to an empty list. This example excludes the Minecraft bundle. With `disallowContainerItems` enabled, the filter also checks the `rpgear:blacklisted` tag, which includes shulker boxes.
+- `rows` (1–6) and `showSortButton` refer to the extra inventory screen. For the RPG screen use the [lines button]($controls) to change visible rows and `startingSlots` for capacity.
+- `keepOnDeath` and `dropOnDeath` refer to legacy extra storage. The main inventory follows the world rule `keepInventory`. Do not turn both options off to keep items.
+
+Next, see [all bag recipes]($recipes) and the [Curios layout]($curios).

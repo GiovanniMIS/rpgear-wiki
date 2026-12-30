@@ -1,0 +1,46 @@
+# Themes and resource packs
+
+Open [Player settings]($player-settings) and choose **RPGear** first. The three themes below change the look of that layout. The separate **Vanilla** layout moves the slots and follows your active resource pack.
+
+The two-tone button cycles through **Fantasy → Vanilla → Resource Pack**. Your choice is saved in `config/rpgear-client.toml`. Enable your pack in Minecraft and select the third mode. Standard layouts work automatically. Button backgrounds come from your pack, action icons from RPGear and accessory icons from Curios.
+
+| Mode | `vanillaStyle` | `useResourcePack` |
+| --- | --- | --- |
+| Fantasy | `false` | `false` |
+| Classic | `true` | `false` |
+| Resource Pack | `true` | `true` |
+
+![Classic](@rpgear:gui/classic)
+
+![Resource pack](@rpgear:gui/mandala)
+
+The wiki repository includes `examples/RPGear-pack-template.zip` with the coordinates filled in. Add your own texture or place this template above the target pack in the resource pack list.
+
+## Create a theme
+
+To create a pack for 1.21.1, make a folder in `resourcepacks`. Put this `pack.mcmeta` at its root.
+
+```json
+{"pack":{"pack_format":34,"description":"My RPGear theme"}}
+```
+
+Add your own square PNG at `assets/minecraft/textures/gui/container/inventory.png`. For a custom layout, create `assets/rpgear/textures/gui/resource_pack.json`. The defaults are shown below. You only need to include changed fields.
+
+```json
+{
+  "window": [0, 0, 176, 166],
+  "border": 7,
+  "background": [101, 57, 28, 18],
+  "player": [25, 7, 51, 72],
+  "main": [7, 83, 18, 18],
+  "hotbar": [7, 141, 18, 18],
+  "armor": [7, 25, 18, 18],
+  "craft": [97, 17, 18, 18],
+  "result": [151, 25, 22, 22],
+  "arrow": [135, 29, 16, 14]
+}
+```
+
+Use `[x, y, width, height]` on a 256×256 grid from the top left, even for HD sources up to 4096×4096. Pick a clean tileable area for `background`. Set `border` to 1–7. The source crafting arrow should point right. For a ZIP, put `pack.mcmeta` and `assets` directly at the root. Press **F3 + T** to reload.
+
+Resource packs change the interface. Since 1.1.20, [trinkets]($cosmetics) use in-game IDs.

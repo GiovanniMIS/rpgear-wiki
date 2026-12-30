@@ -1,0 +1,37 @@
+# The 14 Curios slots
+
+Hover over an empty Curios slot to see its name. Use the numbers in the table for commands and server settings.
+
+**1–4** run down the right side of the character. Below the character, **5–9** run left to right across the first row and **10–14** across the second.
+
+![Slot numbers used in commands and server settings](@rpgear:gui/curios)
+
+| No. | Key | Default type | Use |
+| --- | --- | --- | --- |
+| 1 | `slot1` | `head` | Head / mask |
+| 2 | `slot2` | `necklace` | Necklace |
+| 3 | `slot3` | `necklace` | Necklace |
+| 4 | `slot4` | `back` | Back |
+| 5 | `slot5` | `ring` | Ring |
+| 6 | `slot6` | `hands` | Hand |
+| 7 | `slot7` | `hands` | Hand |
+| 8 | `slot8` | `bracelet` | Bracelet |
+| 9 | `slot9` | `belt` | Belt |
+| 10 | `slot10` | `ring` | Ring |
+| 11 | `slot11` | `feet` | Foot |
+| 12 | `slot12` | `feet` | Foot |
+| 13 | `slot13` | `auto` | Spellbook or charm |
+| 14 | `slot14` | `charm` | Charm |
+
+To replace the mask with a ring, set `slot1 = "ring"` under `[equipment]`. Press **Tab** in the command for Curios types. Repeated types use separate indices. `auto` restores the slot’s original mapping. For slot 13 that means `spellbook` with Iron’s Spells ’n Spellbooks or `charm` without it. If a slot leaves the main layout, check the **C** side panel.
+
+## Remap and lock a slot
+
+```mcfunction
+/rpgear Alex equipment 1 ring
+/rpgear revoke Alex lock 1
+/rpgear reward Alex unlock 1
+/rpgear Alex equipment 1 reset
+```
+
+These commands change the mask to a ring, lock and unlock the position, then restore the server mapping. To add a ring outside the numbered slots use `/rpgear reward Alex extra ring 1`.

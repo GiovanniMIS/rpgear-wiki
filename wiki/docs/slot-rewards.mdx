@@ -1,0 +1,32 @@
+# Granting and revoking slots
+
+For command rewards and other FTB tools that can execute commands as the player, use permission level 2. Replace `@s` with a player name when using the server console.
+
+```mcfunction
+/rpgear reward @s main 3
+/rpgear reward @s personal 2
+/rpgear reward @s unlock 5
+/rpgear reward @s extra ring 1
+```
+
+These commands also work without FTB Quests or on older builds without native RPGear reward types. For personal progress, turn off **Team Reward**. Repeatable quests can add more slots each time. Setting an absolute main or personal capacity replaces the previous baseline and reward increases for that category. Use `reward` and `revoke` for quest progression.
+
+## Revoking rewards and resetting slot progress
+
+Use permission level 2. Replace `@s` with a player name or UUID when using the server console.
+
+| Command | Effect |
+|---|---|
+| `/rpgear revoke @s main 3` | Remove three awarded main inventory slots. |
+| `/rpgear revoke @s personal 2` | Remove two awarded personal slots. |
+| `/rpgear revoke @s lock 5` | Lock fixed relic slot 5 for this player, even if open by default. Use `/rpgear reward @s unlock 5` to reopen it. |
+| `/rpgear revoke @s extra ring 1` | Remove one extra ring slot awarded by RPGear. |
+| `/rpgear revoke @s all` | Revoke all RPGear slot rewards and restore the configured `lockedEquipment` list. |
+
+Free up inventory space and remove equipment and cosmetics from affected slots first. If anything blocks the operation, the whole command is cancelled. Extra slots are removed from the end of each type.
+
+Resetting slots preserves bags, the manually configured personal baseline, slot mappings, slots from other mods and FTB quest progress. Reset quests separately in FTB Quests if needed. In early test saves without separate reward tracking, amounts above the server baseline count as rewards. The command `/rpgear <player> main set N` sets a personal baseline that survives later reward resets.
+
+The command `/rpgear revoke Alex all` applies only to slots. See separate commands for [trinkets and skins]($cosmetics).
+
+[Six examples in the FTB Quests editor]($ftb-quests)

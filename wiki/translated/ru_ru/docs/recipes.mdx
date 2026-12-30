@@ -1,0 +1,227 @@
+# Сумки и рецепты
+
+Поменяем первый рюкзак так, чтобы он давал десять ячеек. В файле `config/rpgear-server.toml` замените раздел `[bags.backpack_6]`. Число в ID останется прежним.
+
+```toml
+[bags.backpack_6]
+slots = 10
+recipe = [
+  "minecraft:string",  "minecraft:leather", "minecraft:string",
+  "minecraft:leather", "minecraft:chest",   "minecraft:leather",
+  "-",                 "minecraft:leather", "-"
+]
+```
+
+| Слева | По центру | Справа |
+| --- | --- | --- |
+| Нить | Кожа | Нить |
+| Кожа | Сундук | Кожа |
+| Пусто | Кожа | Пусто |
+
+Заполняйте девять позиций слева направо по рядам. `"-"` означает пустую ячейку. Поддерживаются предметы других модов, теги вроде `"#minecraft:planks"` и предыдущая сумка как ингредиент. Чтобы отключить рецепт, замените весь список на `recipe = []`. Результат крафта создаётся без окраски.
+
+Ниже приведены все 24 стандартных раздела версии 1.1.23. Для возврата исходного рецепта скопируйте только нужный раздел поверх существующего.
+
+## Рюкзаки
+
+```toml
+[bags.backpack_6]
+slots = 6
+recipe = [
+  "minecraft:string", "minecraft:leather", "minecraft:string",
+  "minecraft:leather", "minecraft:chest", "minecraft:leather",
+  "minecraft:leather", "minecraft:leather", "minecraft:leather"
+]
+
+[bags.backpack_12]
+slots = 12
+recipe = [
+  "minecraft:string", "minecraft:copper_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_6", "minecraft:leather",
+  "minecraft:leather", "minecraft:copper_ingot", "minecraft:leather"
+]
+
+[bags.backpack_18]
+slots = 18
+recipe = [
+  "minecraft:string", "minecraft:iron_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_12", "minecraft:leather",
+  "minecraft:leather", "minecraft:iron_ingot", "minecraft:leather"
+]
+
+[bags.backpack_24]
+slots = 24
+recipe = [
+  "minecraft:string", "minecraft:gold_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_18", "minecraft:leather",
+  "minecraft:leather", "minecraft:gold_ingot", "minecraft:leather"
+]
+
+[bags.backpack_30]
+slots = 30
+recipe = [
+  "minecraft:string", "minecraft:lapis_lazuli", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_24", "minecraft:leather",
+  "minecraft:leather", "minecraft:lapis_lazuli", "minecraft:leather"
+]
+
+[bags.backpack_36]
+slots = 36
+recipe = [
+  "minecraft:string", "minecraft:emerald", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_30", "minecraft:leather",
+  "minecraft:leather", "minecraft:emerald", "minecraft:leather"
+]
+
+[bags.backpack_42]
+slots = 42
+recipe = [
+  "minecraft:string", "minecraft:diamond", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_36", "minecraft:leather",
+  "minecraft:leather", "minecraft:diamond", "minecraft:leather"
+]
+
+[bags.backpack_48]
+slots = 48
+recipe = [
+  "minecraft:string", "minecraft:amethyst_shard", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_42", "minecraft:leather",
+  "minecraft:leather", "minecraft:amethyst_shard", "minecraft:leather"
+]
+
+[bags.backpack_54]
+slots = 54
+recipe = [
+  "minecraft:string", "minecraft:netherite_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:backpack_48", "minecraft:leather",
+  "minecraft:leather", "minecraft:netherite_ingot", "minecraft:leather"
+]
+```
+
+## Подсумки
+
+```toml
+[bags.hipbag_4]
+slots = 4
+recipe = [
+  "minecraft:string", "minecraft:leather", "minecraft:string",
+  "minecraft:leather", "minecraft:rabbit_hide", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_8]
+slots = 8
+recipe = [
+  "minecraft:string", "minecraft:copper_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_4", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_12]
+slots = 12
+recipe = [
+  "minecraft:string", "minecraft:iron_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_8", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_16]
+slots = 16
+recipe = [
+  "minecraft:string", "minecraft:gold_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_12", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_20]
+slots = 20
+recipe = [
+  "minecraft:string", "minecraft:lapis_lazuli", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_16", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_24]
+slots = 24
+recipe = [
+  "minecraft:string", "minecraft:emerald", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_20", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_28]
+slots = 28
+recipe = [
+  "minecraft:string", "minecraft:diamond", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_24", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_32]
+slots = 32
+recipe = [
+  "minecraft:string", "minecraft:amethyst_shard", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_28", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.hipbag_36]
+slots = 36
+recipe = [
+  "minecraft:string", "minecraft:netherite_ingot", "minecraft:string",
+  "minecraft:leather", "rpgear:hipbag_32", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+```
+
+## Личные сумки
+
+```toml
+[bags.personal_bag_3]
+slots = 3
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:leather", "minecraft:ender_pearl", "minecraft:leather",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.personal_bag_6]
+slots = 6
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:copper_ingot", "rpgear:personal_bag_3", "minecraft:copper_ingot",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.personal_bag_9]
+slots = 9
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:iron_ingot", "rpgear:personal_bag_6", "minecraft:iron_ingot",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.personal_bag_12]
+slots = 12
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:gold_ingot", "rpgear:personal_bag_9", "minecraft:gold_ingot",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.personal_bag_15]
+slots = 15
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:lapis_lazuli", "rpgear:personal_bag_12", "minecraft:lapis_lazuli",
+  "-", "minecraft:leather", "-"
+]
+
+[bags.personal_bag_18]
+slots = 18
+recipe = [
+  "-", "minecraft:string", "-",
+  "minecraft:emerald", "rpgear:personal_bag_15", "minecraft:emerald",
+  "-", "minecraft:leather", "-"
+]
+```

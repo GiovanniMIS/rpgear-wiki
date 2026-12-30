@@ -1,0 +1,14 @@
+#Use the vanilla layout instead of fantasy.
+vanillaStyle = false
+#Adapt the vanilla layout to the active Minecraft resource pack.
+useResourcePack = false
+#Use the compact Minecraft inventory layout on the inventory key.
+vanillaInventory = false
+#Show the quick theme switch in the RPG inventory.
+themeButton = true
+#Show active effects above the inventory.
+effectIcons = true
+#Animate row scrolling in the inventory and at stations.
+smoothScroll = true
+#Up to seven player attribute IDs in display order. Use auto for the default and - for a blank row.
+statRows = ["auto"]

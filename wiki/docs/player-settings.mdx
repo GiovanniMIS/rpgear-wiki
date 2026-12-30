@@ -1,0 +1,46 @@
+# Player settings
+
+In Survival, press **E** and click the bag beside your character. Put down any item on your cursor first. **Done** saves both tabs. **Cancel** discards unsaved changes. **Reset tab** restores the current tab. [Bag appearance]($appearance) saves separately.
+
+![Inventory settings](@rpgear:gui/settings_en)
+
+## Two inventory layouts
+
+**RPGear** shows equipment and seven attribute rows next to your character. Choose one of [three themes]($themes). Turn off **Quick theme button** to hide the shortcut. You can still reach settings through the bag icon.
+
+**Vanilla** follows the active resource pack. The three bag slots sit beside your offhand and personal storage appears on the right. Use the button at the top left of your character preview to open Curios. Press **O** for the original Minecraft inventory with its recipe book. Both keys can be rebound in Minecraft.
+
+![Vanilla layout with personal storage](@rpgear:gui/vanilla_en)
+
+Scroll over the lines button to change the number of visible rows, or over the grid to scroll through items. Capacity stays the same. You can toggle effect icons and smooth scrolling independently. The scrolling option also applies to the player inventory at workstations.
+
+## Pick your attributes
+
+1. On the **Attributes** tab, choose a row on the left.
+2. Search by name or ID. For example, enter `neoforge:swim_speed` and click the swim speed result on the right.
+3. Hover to see the value and ID. Choosing an attribute already in another row swaps the two. Click × to clear a row.
+4. Click **Done**. The panel appears in the RPGear layout.
+
+![Search and row order](@rpgear:gui/stats_en)
+
+![Swim speed in the second row](@rpgear:gui/reordered_en)
+
+Available attributes depend on what installed mods sync to the client for your character. RPGear also receives attack damage and knockback resistance from the server while the menu is open.
+
+## Client file
+
+Settings live in `config/rpgear-client.toml` in your game directory. Two players on the same server can choose different settings. Accounts sharing the same game directory share this file. To edit it manually, close the game and replace the relevant fields in the existing file.
+
+Example using the classic RPGear theme, a hidden shortcut and three rows
+
+```toml
+vanillaInventory = false
+vanillaStyle = true
+useResourcePack = false
+themeButton = false
+effectIcons = true
+smoothScroll = true
+statRows = ["minecraft:generic.max_health", "neoforge:swim_speed", "minecraft:generic.armor"]
+```
+
+Use `statRows = ["auto"]` for the default selection and `"-"` for a blank row. Set `vanillaInventory = true` to use the Vanilla layout.

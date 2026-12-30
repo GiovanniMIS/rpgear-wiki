@@ -1,0 +1,21 @@
+# Graves and recovery
+
+RPGear keeps a journal of grave transfers. After an unexpected shutdown, the server checks unfinished transfers and automatically recovers inventory data. This includes cases where several players looted the same grave or a player looted several graves and died again before the world saved.
+
+Recovery was tested separately with **GraveStone Mod 1.0.40**, **Corpse 1.1.22** and **Corail Tombstone 9.5.6**. All three are optional. Keep regular world backups.
+
+## After a crash
+
+On startup the server reads `<world>/rpgear/grave-journal/`. Look for `Grave journal restored` in the log after a recovery. No command or TOML switch is needed.
+
+| Saved state | Result |
+| --- | --- |
+| Inventory was cleared and the new grave was never saved | The server restores the player snapshot taken before death |
+| The player took the items but the grave is still full on disk | The incomplete claim rolls back. Collect the items again |
+| The player collected several graves and died | The server compares the operations and removes confirmed duplicates from the new grave |
+
+When several people open the same grave, the server checks all participants in one operation. A rollback affects a full player snapshot, so later changes may be lost.
+
+## Backups
+
+Stop the server and copy the entire world, including the player files and the journal. Restore files from the same backup. The journal only covers supported grave operations. Ordinary chest transfers and manual inventory edits are outside its scope.

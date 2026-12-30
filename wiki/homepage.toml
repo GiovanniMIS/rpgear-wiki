@@ -1,0 +1,20 @@
+summary = "A scrollable RPG inventory with 24 bags and 14 Curios slots. Collect backpack skins and wear trophies from quests and advancements."
+layout = ["description", "navigation", "links"]
+featured = ["$getting-started", "$player-settings", "$appearance", "$server", "$ftb-quests"]
+
+[sections.description]
+body = '''
+Sort loot at the chest, keep tools in their usual slots and tuck valuables into a personal bag. Its contents stay with you even when you die.
+
+Wear a backpack, a hip bag and a personal bag together. Choose from **24 bags** and equip accessories in **14 Curios slots**. Scroll through extra rows at a chest, crafting table or ME Terminal.
+
+Choose the RPGear layout with a custom stat panel or a vanilla layout with personal storage on the right. Each player can choose their own view.
+
+![Fantasy inventory](@rpgear:gui/fantasy)
+
+Choose from six backpack designs, dye the leather and trim, and hang up to three trinkets on your bags. Even a modded item can swing from a chain. Other players can see your gear too.
+
+![Backpacks and trophies](@rpgear:gui/trinkets)
+
+With **FTB Quests**, a quest can unlock more storage, a relic slot, a backpack skin or a trinket.
+'''
