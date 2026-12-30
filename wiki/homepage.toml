@@ -1,6 +1,6 @@
 summary = "A scrollable RPG inventory with 24 bags and 14 Curios slots. Collect backpack skins and wear trophies from quests and advancements."
 layout = ["description", "navigation", "links"]
-featured = ["$getting-started", "$player-settings", "$appearance", "$server", "$ftb-quests"]
+featured = ["$getting-started", "$player-settings", "$server", "$ftb-quests"]
 
 [sections.description]
 body = '''
